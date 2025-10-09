@@ -31,9 +31,9 @@ if (args.Contains("--seed"))
     using var scope = app.Services.CreateScope();
     var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
 
-    Console.WriteLine("🌱 Seeding the database...");
+    Console.WriteLine("Seeding the database...");
     await DatabaseSeeder.Seed(dbContext, CancellationToken.None);
-    Console.WriteLine("✅ Database seeded successfully!");
+    Console.WriteLine("Database seeded successfully!");
     return;
 }    
 
